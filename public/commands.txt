@@ -1,0 +1,5 @@
+npm install express mongoose cors bcryptjs jsonwebtoken
+node server.js
+npm install @google/genai
+
+key api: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
